@@ -34,8 +34,9 @@ This page is used to inform users about the privacy policy regarding the "Fathak
 * The bot may contain links to external websites and services. Users are advised to review the privacy policies of these external websites and services.
 # hanges to the Privacy Policy
 * We reserve the right to modify the privacy policy from time to time. Users are encouraged to periodically review this page for updates.
-# Inquiries and Contact
-* If you have any questions or concerns regarding this privacy policy, please contact the developer for assistance.
+# Questions
+* If you have any questions or are concerned about what data might be being stored from your account, please contact the [support server](https://discord.gg/xQ3BW9krzE). For more information, you can review the [Discord Terms Of Service](https://discord.com/terms).
+
 
 
 
