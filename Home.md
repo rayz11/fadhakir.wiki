@@ -1,1 +1,1 @@
-Welcome to the fadhakir wiki!
+Welcome to the Fathakr wiki!
